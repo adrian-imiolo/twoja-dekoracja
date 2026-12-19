@@ -5,12 +5,12 @@ the runbook to bring it back.
 
 ## What state it was left in
 
-| Service                                                | State                                                                                                                                                          |
-| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Vercel project `twoja-dekoracja` (`adrian-projects95`) | **Kept, empty.** No deployments, GitHub disconnected, no domains. Settings and the three env vars below are still stored.                                      |
-| Resend                                                 | Account kept. Whether the API key survived depends on the pause checklist; check before step 3.                                                                |
-| `twoja-dekoracja.pl`                                   | Registered at cyber_Folks, paid through 2027-09-11. Removed from Vercel. It never resolved: the nameservers point at cyber_Folks, which serves no zone for it. |
-| GitHub                                                 | Repo, issues and CI unchanged.                                                                                                                                 |
+| Service                                                | State                                                                                                                                                                                                                                   |
+| ------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Vercel project `twoja-dekoracja` (`adrian-projects95`) | **Kept, empty.** No deployments, GitHub disconnected, no domains. Settings and the three env vars below are still stored.                                                                                                               |
+| Resend                                                 | Account kept. Whether the API key survived depends on the pause checklist; check before step 3.                                                                                                                                         |
+| `twoja-dekoracja.pl`                                   | Registered at cyber_Folks, paid through 2027-09-11, renewal cancelled: it lapses after that date and anyone can register it. Removed from Vercel. It never resolved: the nameservers point at cyber_Folks, which serves no zone for it. |
+| GitHub                                                 | Repo, issues and CI unchanged.                                                                                                                                                                                                          |
 
 There is no database, auth, payment provider, file storage or monitoring, so
 there is no data to restore and no webhook to re-register.
