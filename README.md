@@ -1,5 +1,8 @@
 # Twoja Dekoracja
 
+> **Paused since 2026-12-19.** The site is offline and costs nothing. To bring
+> it back, follow [docs/REACTIVATE.md](docs/REACTIVATE.md).
+
 Portfolio and enquiry site for a Szczecin event-decoration business: weddings,
 birthdays and christenings. A statically generated Next.js site with the local
 SEO setup that brings in enquiries; its sole purpose is generating them.
@@ -47,8 +50,9 @@ ranks worst ("Contact submission"), so a missing key is caught twice:
 
 ## Deployment
 
-Hosted on Vercel. A push to `main` deploys to production; every pull request
-gets a preview deployment. There is no manual deploy step.
+Hosted on Vercel. While the project is active, a push to `main` deploys to
+production and every pull request gets a preview deployment. While it is
+paused, the Git integration is disconnected and nothing deploys.
 
 ## Docs
 
